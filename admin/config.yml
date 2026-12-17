@@ -1,0 +1,46 @@
+backend:
+  name: turbo-github
+  turbo_site_id: REPLACE_WITH_DECAP_TURBO_SITE_ID
+  branch: main
+
+locale: 'ar'
+media_folder: 'assets/uploads'
+public_folder: '/assets/uploads'
+
+site_url: '/'
+display_url: '/'
+
+collections:
+  - name: 'site'
+    label: 'محتوى الموقع'
+    files:
+      - name: 'main'
+        label: 'الصفحة الرئيسية والملف المهني'
+        file: 'content/site.json'
+        format: 'json'
+        fields:
+          - { label: 'الاسم بالعربية', name: 'hero_name_ar', widget: 'string' }
+          - { label: 'الاسم بالإنجليزية', name: 'hero_name_en', widget: 'string' }
+          - { label: 'المسمى المهني بالعربية', name: 'hero_title_ar', widget: 'string' }
+          - { label: 'المسمى المهني بالإنجليزية', name: 'hero_title_en', widget: 'string' }
+          - { label: 'التخصصات بالعربية', name: 'hero_lead_ar', widget: 'string' }
+          - { label: 'التخصصات بالإنجليزية', name: 'hero_lead_en', widget: 'string' }
+          - { label: 'نبذة الواجهة بالعربية', name: 'hero_text_ar', widget: 'text' }
+          - { label: 'نبذة الواجهة بالإنجليزية', name: 'hero_text_en', widget: 'text' }
+          - { label: 'نبذة عني بالعربية', name: 'about_ar', widget: 'text' }
+          - { label: 'نبذة عني بالإنجليزية', name: 'about_en', widget: 'text' }
+          - label: 'المبادرات التطويرية'
+            name: 'initiatives'
+            widget: 'list'
+            summary: '{{fields.title_ar}}'
+            fields:
+              - { label: 'اسم المبادرة بالعربية', name: 'title_ar', widget: 'string' }
+              - { label: 'اسم المبادرة بالإنجليزية', name: 'title_en', widget: 'string' }
+              - { label: 'الوصف بالعربية', name: 'description_ar', widget: 'text' }
+              - { label: 'الوصف بالإنجليزية', name: 'description_en', widget: 'text' }
+              - { label: 'التصنيف بالعربية', name: 'tag_ar', widget: 'string' }
+              - { label: 'التصنيف بالإنجليزية', name: 'tag_en', widget: 'string' }
+          - { label: 'وصف الجائزة بالعربية', name: 'award_ar', widget: 'text' }
+          - { label: 'وصف الجائزة بالإنجليزية', name: 'award_en', widget: 'text' }
+          - { label: 'البريد الإلكتروني', name: 'email', widget: 'string' }
+          - { label: 'رقم التواصل', name: 'phone', widget: 'string' }

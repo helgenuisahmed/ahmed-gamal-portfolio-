@@ -1,0 +1,22 @@
+{
+  "hero_name_ar": "أحمد جمال حسن",
+  "hero_name_en": "Ahmed Gamal Hassan",
+  "hero_title_ar": "قائد تربوي وإداري",
+  "hero_title_en": "Educational & School Leader",
+  "hero_lead_ar": "الإدارة المدرسية · التطوير المؤسسي · الجودة التعليمية · التحول الرقمي",
+  "hero_lead_en": "School Leadership · Institutional Development · Educational Quality · Digital Transformation",
+  "hero_text_ar": "أعمل على تحويل الاحتياجات والتحديات التعليمية إلى خطط تطوير ومبادرات عملية، وبناء بيئات مدرسية أكثر كفاءة، وتعزيز جودة الأداء ونواتج التعلم.",
+  "hero_text_en": "I turn educational needs and challenges into practical improvement plans and initiatives, building more effective school environments and strengthening performance quality and learning outcomes.",
+  "about_ar": "قائد تربوي وإداري بخبرة مهنية تتجاوز 14 عامًا في قطاع التعليم، تدرج خلالها من العمل التعليمي إلى المسؤوليات الإدارية والتقنية والقيادة المدرسية. يمتلك خبرة في التخطيط التشغيلي، والإشراف على الأداء المدرسي، وإدارة فرق العمل، والتقويم الذاتي والخارجي، وإعداد خطط التحسين، وتحسين نواتج التعلم، وتطوير الأنظمة والمنصات التعليمية. يركز على تحويل الاحتياجات المؤسسية إلى مبادرات قابلة للتنفيذ والمتابعة وقياس الأثر.",
+  "about_en": "An educational and school leader with more than 14 years of experience, progressing from classroom teaching to technical, administrative, and school leadership responsibilities. Experienced in operational planning, school performance supervision, team coordination, self and external evaluation, improvement planning, learning outcomes, and educational platforms. Focused on turning institutional needs into initiatives that can be implemented, monitored, and evaluated.",
+  "initiatives": [
+    {"title_ar":"ساعة إتقان","title_en":"Mastery Hour","description_ar":"مبادرة لمعالجة الفاقد التعليمي لدى طلاب المرحلة الابتدائية، من خلال التركيز على المهارات الأساسية ومتابعة تقدم المتعلمين.","description_en":"An initiative addressing learning loss among primary students through focused support in foundational skills and progress monitoring.","tag_ar":"تحسين نواتج التعلم","tag_en":"Learning outcomes"},
+    {"title_ar":"منصة واحدة.. أداء متكامل","title_en":"One Platform, Integrated Performance","description_ar":"المشاركة في تطوير منصة ViewClass وتوسيع توظيفها في التخطيط والمتابعة والتقويم وتوثيق الأداء.","description_en":"Contributing to the development and broader use of ViewClass for planning, follow-up, assessment, and performance documentation.","tag_ar":"ViewClass","tag_en":"ViewClass"},
+    {"title_ar":"مسار التمكين","title_en":"Empowerment Pathway","description_ar":"مسار لدعم التحصيل الدراسي ورفع جاهزية الطلاب لاختبارات نافس عبر المهارات الأساسية والتدريب والاختبارات المحاكية.","description_en":"A pathway to strengthen achievement and prepare students for NAFS through foundational skills, practice, and mock assessments.","tag_ar":"التحصيل والاستعداد","tag_en":"Achievement & readiness"},
+    {"title_ar":"إنجازاتي.. أرتبها اليوم لأصنع تميزي غدًا","title_en":"My Achievements, Organized Today for Tomorrow","description_ar":"مبادرة لتنظيم إنجازات المتعلمين وأعمالهم وتوثيقها بما يعزز المسؤولية والتأمل في التعلم.","description_en":"An initiative to organize and document students’ achievements and work, encouraging ownership and reflection on learning.","tag_ar":"التوثيق والتحفيز","tag_en":"Documentation & motivation"}
+  ],
+  "award_ar": "المركز الأول في النسخة الأولى من جائزة الشيخ عبدالخالق بن سعيد بن كدسه على مستوى مدارس الحجاز، مع جائزة مالية قدرها 5,000 ريال.",
+  "award_en": "First place in the inaugural Sheikh Abdulkhaleq bin Saeed bin Kadasa Award at Al Hijaz Schools, with a prize of SAR 5,000.",
+  "email": "helgenuisahmed@gmail.com",
+  "phone": "+966 59 649 7843"
+}
