@@ -3,6 +3,13 @@ const menu=document.getElementById("menuToggle");
 const nav=document.getElementById("nav");
 let language="ar";
 
+// Resolve CMS media paths relative to the GitHub Pages project folder.
+function assetUrl(path){
+  if(!path) return "";
+  try{return new URL(String(path).replace(/^\\/+/, ""), document.baseURI).href;}
+  catch{return path;}
+}
+
 function setLanguage(lang){
   language=lang;
   document.documentElement.lang=lang;
@@ -44,7 +51,7 @@ async function loadManagedContent(){
     const data=await response.json();
     window.siteContent=data;
     const photo=document.getElementById("profilePhoto");const fallback=document.getElementById("profileFallback");
-    if(photo&&data.profile_photo){photo.src=data.profile_photo;photo.hidden=false;if(fallback)fallback.hidden=true;}
+    if(photo&&data.profile_photo){photo.src=assetUrl(data.profile_photo);photo.hidden=false;if(fallback)fallback.hidden=true;}
     const hero=document.querySelector(".hero-copy");
     const heroName=hero?.querySelector("h1");
     const heroTitle=hero?.querySelector("h2");
@@ -73,9 +80,9 @@ let activeCourseTab="attended";
 function makeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
 function openModal(title,body,image){const root=document.getElementById("modalContent");root.replaceChildren();root.append(makeEl("h3","modal-title",title),makeEl("p","modal-description",body||""));if(image){const img=makeEl("img","modal-image");img.src=image;img.alt=title;root.append(img);}const m=document.getElementById("detailModal");m.classList.add("open");m.setAttribute("aria-hidden","false");}
 function closeModal(){const m=document.getElementById("detailModal");m.classList.remove("open");m.setAttribute("aria-hidden","true");}
-function renderCourses(data){const root=document.getElementById("courseCards");if(!root)return;root.replaceChildren();const items=activeCourseTab==="attended"?(data.courses_attended||[]):(data.programs_delivered||[]);if(!items.length){root.append(makeEl("p","empty-note",language==="ar"?"سيتم عرض التفاصيل هنا عند إضافتها من لوحة التحكم.":"Details will appear here once added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","initiative-card");card.append(makeEl("h3","",language==="ar"?item.name_ar:item.name_en),makeEl("p","",language==="ar"?item.role_ar||item.provider_ar||"":item.role_en||item.provider_en||""),makeEl("p","",language==="ar"?item.hours_ar||"":item.hours_en||""),makeEl("p","",item.date||""));if(item.attachment){const a=makeEl("a","attachment-link",language==="ar"?"عرض الشهادة أو المرفق":"View certificate or attachment");a.href=item.attachment;a.target="_blank";a.rel="noopener";card.append(a);}root.append(card);});}
-function renderPlatforms(items){const root=document.getElementById("platformCards");if(!root)return;root.replaceChildren();(items||[]).forEach(item=>{const card=makeEl("button","platform-card");card.type="button";if(item.logo){const img=makeEl("img","platform-logo");img.src=item.logo;img.alt=item.name_ar;card.append(img);}else card.append(makeEl("span","platform-initial",item.name_ar.slice(0,2)));card.append(makeEl("strong","",language==="ar"?item.name_ar:item.name_en),makeEl("small","",language==="ar"?item.category_ar:item.category_en));card.addEventListener("click",()=>openModal(language==="ar"?item.name_ar:item.name_en,language==="ar"?item.description_ar:item.description_en,item.logo));root.append(card);});}
-function renderGallery(items){const root=document.getElementById("galleryCards");if(!root)return;root.replaceChildren();if(!items?.length){root.append(makeEl("p","empty-note",language==="ar"?"ستظهر صور المشاركات والفعاليات بعد إضافتها من لوحة التحكم.":"Activity photos will appear here after being added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","gallery-card");const img=makeEl("img","gallery-image");img.src=item.image;img.alt=item.title_ar;card.append(img,makeEl("h3","",language==="ar"?item.title_ar:item.title_en),makeEl("p","",item.date||""),makeEl("p","",language==="ar"?item.description_ar:item.description_en));root.append(card);});}
+function renderCourses(data){const root=document.getElementById("courseCards");if(!root)return;root.replaceChildren();const items=activeCourseTab==="attended"?(data.courses_attended||[]):(data.programs_delivered||[]);if(!items.length){root.append(makeEl("p","empty-note",language==="ar"?"سيتم عرض التفاصيل هنا عند إضافتها من لوحة التحكم.":"Details will appear here once added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","initiative-card");card.append(makeEl("h3","",language==="ar"?item.name_ar:item.name_en),makeEl("p","",language==="ar"?item.role_ar||item.provider_ar||"":item.role_en||item.provider_en||""),makeEl("p","",language==="ar"?item.hours_ar||"":item.hours_en||""),makeEl("p","",item.date||""));if(item.attachment){const a=makeEl("a","attachment-link",language==="ar"?"عرض الشهادة أو المرفق":"View certificate or attachment");a.href=assetUrl(item.attachment);a.target="_blank";a.rel="noopener";card.append(a);}root.append(card);});}
+function renderPlatforms(items){const root=document.getElementById("platformCards");if(!root)return;root.replaceChildren();(items||[]).forEach(item=>{const card=makeEl("button","platform-card");card.type="button";if(item.logo){const img=makeEl("img","platform-logo");img.src=assetUrl(item.logo);img.alt=item.name_ar;card.append(img);}else card.append(makeEl("span","platform-initial",item.name_ar.slice(0,2)));card.append(makeEl("strong","",language==="ar"?item.name_ar:item.name_en),makeEl("small","",language==="ar"?item.category_ar:item.category_en));card.addEventListener("click",()=>openModal(language==="ar"?item.name_ar:item.name_en,language==="ar"?item.description_ar:item.description_en,assetUrl(item.logo)));root.append(card);});}
+function renderGallery(items){const root=document.getElementById("galleryCards");if(!root)return;root.replaceChildren();if(!items?.length){root.append(makeEl("p","empty-note",language==="ar"?"ستظهر صور المشاركات والفعاليات بعد إضافتها من لوحة التحكم.":"Activity photos will appear here after being added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","gallery-card");const img=makeEl("img","gallery-image");img.src=assetUrl(item.image);img.alt=item.title_ar;card.append(img,makeEl("h3","",language==="ar"?item.title_ar:item.title_en),makeEl("p","",item.date||""),makeEl("p","",language==="ar"?item.description_ar:item.description_en));root.append(card);});}
 document.querySelectorAll("[data-course-tab]").forEach(btn=>btn.addEventListener("click",()=>{activeCourseTab=btn.dataset.courseTab;document.querySelectorAll("[data-course-tab]").forEach(b=>b.classList.toggle("active",b===btn));if(window.siteContent)renderCourses(window.siteContent);}));
 document.querySelectorAll("[data-close-modal]").forEach(el=>el.addEventListener("click",closeModal));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
