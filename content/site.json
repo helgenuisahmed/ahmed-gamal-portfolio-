@@ -46,5 +46,56 @@
   "award_ar": "المركز الأول في النسخة الأولى من جائزة الشيخ عبدالخالق بن سعيد بن كدسه على مستوى مدارس الحجاز، مع جائزة مالية قدرها 5,000 ريال.",
   "award_en": "First place in the inaugural Sheikh Abdulkhaleq bin Saeed bin Kadasa Award at Al Hijaz Schools, with a prize of SAR 5,000.",
   "email": "helgenuisahmed@gmail.com",
-  "phone": "+966 59 649 7843"
+  "phone": "+966 59 649 7843",
+  "profile_photo": "",
+  "courses_attended": [],
+  "programs_delivered": [],
+  "platforms": [
+    {
+      "name_ar": "ViewClass",
+      "name_en": "ViewClass",
+      "category_ar": "منصة إدارة التعلم والمتابعة",
+      "category_en": "Learning management and follow-up",
+      "description_ar": "توظيف المنصة في التخطيط والمتابعة وإدارة الجداول والواجبات والتقويم وتوثيق الأداء المدرسي.",
+      "description_en": "Using the platform for planning, follow-up, timetables, assignments, assessment, and school performance documentation.",
+      "logo": ""
+    },
+    {
+      "name_ar": "نظام نور",
+      "name_en": "Noor System",
+      "category_ar": "نظام الإدارة التعليمية",
+      "category_en": "Education management system",
+      "description_ar": "استخدام خدمات النظام في أعمال شؤون الطلاب والعمليات المدرسية.",
+      "description_en": "Using the system services for student affairs and school operations.",
+      "logo": ""
+    },
+    {
+      "name_ar": "منصة مدرستي",
+      "name_en": "Madrasati",
+      "category_ar": "منصة التعليم الإلكتروني",
+      "category_en": "E-learning platform",
+      "description_ar": "توظيف أدوات المنصة لدعم التعليم والتواصل والمهام التعليمية.",
+      "description_en": "Using platform tools to support learning, communication, and educational tasks.",
+      "logo": ""
+    },
+    {
+      "name_ar": "منصة مدارس",
+      "name_en": "Madaris Platform",
+      "category_ar": "نظام إدارة المدارس",
+      "category_en": "School management system",
+      "description_ar": "التعامل مع خدمات المنصة وإجراءات التسجيل والعقود والعمليات المدرسية.",
+      "description_en": "Working with platform services, registration, contracts, and school processes.",
+      "logo": ""
+    },
+    {
+      "name_ar": "Microsoft Teams",
+      "name_en": "Microsoft Teams",
+      "category_ar": "التواصل والاجتماعات والتعليم",
+      "category_en": "Communication, meetings, and learning",
+      "description_ar": "استخدام المنصة في الاجتماعات والتواصل وتنفيذ الأنشطة التعليمية عن بُعد.",
+      "description_en": "Using the platform for meetings, communication, and remote learning activities.",
+      "logo": ""
+    }
+  ],
+  "school_gallery": []
 }
