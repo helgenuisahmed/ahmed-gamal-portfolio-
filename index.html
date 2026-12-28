@@ -19,6 +19,9 @@
     <a href="#experience" data-ar="الخبرات" data-en="Experience">الخبرات</a>
     <a href="#initiatives" data-ar="المبادرات" data-en="Initiatives">المبادرات</a>
     <a href="#achievements" data-ar="الإنجازات" data-en="Achievements">الإنجازات</a>
+    <a href="#courses" data-ar="البرامج والدورات" data-en="Courses">البرامج والدورات</a>
+    <a href="#platforms" data-ar="المنصات" data-en="Platforms">المنصات</a>
+    <a href="#gallery" data-ar="المشاركات" data-en="Gallery">المشاركات</a>
     <a href="#contact" data-ar="التواصل" data-en="Contact">التواصل</a>
   </nav>
   <div class="top-actions">
@@ -43,7 +46,8 @@
       <div class="hero-meta"><span>Jeddah, Saudi Arabia</span><span class="dot"></span><span data-ar="خبرة مهنية منذ 2009" data-en="Professional experience since 2009">خبرة مهنية منذ 2009</span></div>
     </div>
     <div class="hero-panel">
-      <div class="monogram">AGH</div>
+      <img id="profilePhoto" class="profile-photo" src="" alt="الصورة الشخصية لأحمد جمال حسن" hidden>
+      <div class="monogram" id="profileFallback">AGH</div>
       <div class="panel-bottom">
         <span data-ar="قيادة · تطوير · أثر" data-en="LEADERSHIP · DEVELOPMENT · IMPACT">قيادة · تطوير · أثر</span>
         <strong data-ar="من الممارسة إلى التطوير المؤسسي" data-en="From practice to institutional improvement">من الممارسة إلى التطوير المؤسسي</strong>
@@ -108,6 +112,16 @@
   <article class="edu-card"><span class="mini-label" data-ar="الأنظمة والمنصات" data-en="SYSTEMS & PLATFORMS">الأنظمة والمنصات</span><h3>ViewClass · Noor · Jسر · Madrasati</h3><p data-ar="توظيف الأنظمة التعليمية في إدارة العمليات المدرسية والتعلم والمتابعة." data-en="Using educational systems to support school operations, learning, and follow-up.">توظيف الأنظمة التعليمية في إدارة العمليات المدرسية والتعلم والمتابعة.</p></article>
  </div>
 </section>
+
+
+<section class="section wrap" id="courses">
+ <div class="section-heading"><p class="eyebrow" data-ar="التطوير المهني" data-en="PROFESSIONAL DEVELOPMENT">التطوير المهني</p><h2 data-ar="البرامج والدورات المهنية" data-en="Professional courses & programs">البرامج والدورات المهنية</h2><p class="section-intro" data-ar="الدورات التي التحقت بها، والبرامج وورش العمل التي قدمتها أو نفذتها." data-en="Courses I attended and programs or workshops I delivered or implemented.">الدورات التي التحقت بها، والبرامج وورش العمل التي قدمتها أو نفذتها.</p></div>
+ <div class="tab-controls"><button class="tab-btn active" data-course-tab="attended" data-ar="الدورات التي التحقت بها" data-en="Courses attended">الدورات التي التحقت بها</button><button class="tab-btn" data-course-tab="delivered" data-ar="البرامج التي قدمتها أو نفذتها" data-en="Programs delivered">البرامج التي قدمتها أو نفذتها</button></div>
+ <div id="courseCards" class="cards course-cards"></div>
+</section>
+<section class="section section-soft" id="platforms"><div class="wrap"><div class="section-heading"><p class="eyebrow" data-ar="الخبرة التقنية" data-en="DIGITAL EXPERIENCE">الخبرة التقنية</p><h2 data-ar="الأنظمة والمنصات التعليمية" data-en="Educational systems & platforms">الأنظمة والمنصات التعليمية</h2><p class="section-intro" data-ar="مجموعة من الأنظمة والأدوات التي عملت عليها ووظفتها في تطوير العمل المدرسي." data-en="Systems and tools I have used to support and improve school operations.">مجموعة من الأنظمة والأدوات التي عملت عليها ووظفتها في تطوير العمل المدرسي.</p></div><div id="platformCards" class="platform-grid"></div></div></section>
+<section class="section wrap" id="gallery"><div class="section-heading"><p class="eyebrow" data-ar="توثيق ميداني" data-en="FIELD HIGHLIGHTS">توثيق ميداني</p><h2 data-ar="المشاركات والفعاليات المدرسية" data-en="School activities & participation">المشاركات والفعاليات المدرسية</h2><p class="section-intro" data-ar="صور مختارة من الأنشطة والفعاليات والمبادرات المدرسية." data-en="Selected photos from school activities, events, and initiatives.">صور مختارة من الأنشطة والفعاليات والمبادرات المدرسية.</p></div><div id="galleryCards" class="gallery-grid"></div></section>
+<div class="modal" id="detailModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal></div><div class="modal-panel" role="dialog" aria-modal="true"><button class="modal-close" type="button" data-close-modal aria-label="إغلاق">×</button><div id="modalContent"></div></div></div>
 
 <section class="section contact-section" id="contact">
  <div class="wrap contact-layout">
