@@ -6,7 +6,8 @@ let language="ar";
 // Resolve CMS media paths relative to the GitHub Pages project folder.
 function assetUrl(path){
   if(!path) return "";
-  const clean=String(path).replace(/^\\/+/, "");
+  const raw=String(path);
+  const clean=raw.startsWith("/") ? raw.slice(1) : raw;
   return new URL("/ahmed-gamal-portfolio-/" + clean, window.location.origin).href;
 }
 
