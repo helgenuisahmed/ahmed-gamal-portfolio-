@@ -1,14 +1,15 @@
 {
-  "hero_name_ar": "أحمد جمال حسن",
-  "hero_name_en": "Ahmed Gamal Hassan",
+  "profile_photo": "/assets/uploads/whatsapp-image-2026-12-28-at-10.45.11-am.jpeg",
+  "hero_name_ar": "أحمد جمال محمد حسن",
+  "hero_name_en": "Ahmed Gamal Mohamed Hassan",
   "hero_title_ar": "قائد تربوي وإداري",
   "hero_title_en": "Educational & School Leader",
   "hero_lead_ar": "الإدارة المدرسية · التطوير المؤسسي · الجودة التعليمية · التحول الرقمي",
   "hero_lead_en": "School Leadership · Institutional Development · Educational Quality · Digital Transformation",
   "hero_text_ar": "أعمل على تحويل الاحتياجات والتحديات التعليمية إلى خطط تطوير ومبادرات عملية، وبناء بيئات مدرسية أكثر كفاءة، وتعزيز جودة الأداء ونواتج التعلم.",
   "hero_text_en": "I turn educational needs and challenges into practical improvement plans and initiatives, building more effective school environments and strengthening performance quality and learning outcomes.",
-  "about_ar": "أمتلك خبرة مهنية تتجاوز 14 عامًا في قطاع التعليم، تدرجت خلالها من العمل التعليمي إلى المسؤوليات الإدارية والتقنية والقيادة المدرسية. أعمل على توظيف خبراتي في التخطيط التشغيلي، والإشراف على الأداء المدرسي، وإدارة فرق العمل، والتقويم الذاتي والخارجي، وإعداد خطط التحسين، وتطوير نواتج التعلم والأنظمة والمنصات التعليمية.\n\nأؤمن بأن القيادة التعليمية الفاعلة لا تقتصر على إدارة الأعمال اليومية، بل تقوم على تشخيص الاحتياجات، وتطوير الأداء، وتمكين فرق العمل، وتحويل التحديات إلى مبادرات عملية قابلة للتنفيذ والمتابعة وقياس الأثر؛ بما يسهم في بناء بيئة تعليمية أكثر كفاءة وجودة واستدامة.",
-  "about_en": "An educational and school leader with more than 14 years of experience, progressing from classroom teaching to technical, administrative, and school leadership responsibilities. Experienced in operational planning, school performance supervision, team coordination, self and external evaluation, improvement planning, learning outcomes, and educational platforms. Focused on turning institutional needs into initiatives that can be implemented, monitored, and evaluated.",
+  "about_ar": "أمتلك خبرة مهنية تتجاوز 15عامًا في قطاع التعليم، تدرجت خلالها من العمل التعليمي إلى المسؤوليات الإدارية والتقنية والقيادة المدرسية. أعمل على توظيف خبراتي في التخطيط التشغيلي، والإشراف على الأداء المدرسي، وإدارة فرق العمل، والتقويم الذاتي والخارجي، وإعداد خطط التحسين، وتطوير نواتج التعلم والأنظمة والمنصات التعليمية.\n\nأؤمن بأن القيادة التعليمية الفاعلة لا تقتصر على إدارة الأعمال اليومية، بل تقوم على تشخيص الاحتياجات، وتطوير الأداء، وتمكين فرق العمل، وتحويل التحديات إلى مبادرات عملية قابلة للتنفيذ والمتابعة وقياس الأثر؛ بما يسهم في بناء بيئة تعليمية أكثر كفاءة وجودة واستدامة.",
+  "about_en": "An educational and school leader with more than 15 years of experience, progressing from classroom teaching to technical, administrative, and school leadership responsibilities. Experienced in operational planning, school performance supervision, team coordination, self and external evaluation, improvement planning, learning outcomes, and educational platforms. Focused on turning institutional needs into initiatives that can be implemented, monitored, and evaluated.",
   "initiatives": [
     {
       "title_ar": "ساعة إتقان",
@@ -19,7 +20,7 @@
       "tag_en": "Learning outcomes"
     },
     {
-      "title_ar": "منصة واحدة.. أداء متكامل",
+      "title_ar": "منصة واحدة .. أداء متكامل",
       "title_en": "One Platform, Integrated Performance",
       "description_ar": "المشاركة في تطوير منصة ViewClass وتوسيع توظيفها في التخطيط والمتابعة والتقويم وتوثيق الأداء.",
       "description_en": "Contributing to the development and broader use of ViewClass for planning, follow-up, assessment, and performance documentation.",
@@ -35,7 +36,7 @@
       "tag_en": "Achievement & readiness"
     },
     {
-      "title_ar": "إنجازاتي.. أرتبها اليوم لأصنع تميزي غدًا",
+      "title_ar": "إنجازاتي .. أرتبها اليوم لأصنع تميزي غدًا",
       "title_en": "My Achievements, Organized Today for Tomorrow",
       "description_ar": "مبادرة لتنظيم إنجازات المتعلمين وأعمالهم وتوثيقها بما يعزز المسؤولية والتأمل في التعلم.",
       "description_en": "An initiative to organize and document students’ achievements and work, encouraging ownership and reflection on learning.",
@@ -46,10 +47,27 @@
   "award_ar": "المركز الأول في النسخة الأولى من جائزة الشيخ عبدالخالق بن سعيد بن كدسه على مستوى مدارس الحجاز، مع جائزة مالية قدرها 5,000 ريال.",
   "award_en": "First place in the inaugural Sheikh Abdulkhaleq bin Saeed bin Kadasa Award at Al Hijaz Schools, with a prize of SAR 5,000.",
   "email": "helgenuisahmed@gmail.com",
-  "phone": "+966 59 649 7843",
-  "profile_photo": "",
-  "courses_attended": [],
-  "programs_delivered": [],
+  "phone": "966596497843",
+  "courses_attended": [
+    {
+      "name_ar": "المعلمين المستجدين",
+      "name_en": "المعلمين المستجدين",
+      "provider_ar": "التدريب التربوي والابتعاث",
+      "hours_ar": "20",
+      "date": "09/02/2013",
+      "attachment": "/assets/uploads/001-المعلمين-المستجدين.pdf"
+    }
+  ],
+  "programs_delivered": [
+    {
+      "name_ar": "إدارة البيئة التعليمية",
+      "name_en": "إدارة البيئة التعليمية",
+      "provider_ar": "معلمين",
+      "hours_ar": "8",
+      "date": "17/02/2018",
+      "attachment": "/assets/uploads/001-إدارة-البيئة-التعليمية.pdf"
+    }
+  ],
   "platforms": [
     {
       "name_ar": "ViewClass",
@@ -95,7 +113,21 @@
       "description_ar": "استخدام المنصة في الاجتماعات والتواصل وتنفيذ الأنشطة التعليمية عن بُعد.",
       "description_en": "Using the platform for meetings, communication, and remote learning activities.",
       "logo": ""
+    },
+    {
+      "name_ar": "كلاسيرا",
+      "name_en": "Classera",
+      "category_en": "SMART LEARNING",
+      "description_ar": "مدير النظام",
+      "logo": "/assets/uploads/logo.png"
     }
   ],
-  "school_gallery": []
+  "school_gallery": [
+    {
+      "title_ar": "اليوم الوطني السعودي 96",
+      "title_en": "Saudi National Day 96",
+      "date": "23/09/2026",
+      "image": "/assets/uploads/whatsapp-image-2026-10-01-at-10.56.45-am.jpeg"
+    }
+  ]
 }
