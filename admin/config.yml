@@ -19,6 +19,7 @@ collections:
         file: 'content/site.json'
         format: 'json'
         fields:
+          - { label: 'الصورة الشخصية', name: 'profile_photo', widget: 'image', required: false }
           - { label: 'الاسم بالعربية', name: 'hero_name_ar', widget: 'string' }
           - { label: 'الاسم بالإنجليزية', name: 'hero_name_en', widget: 'string' }
           - { label: 'المسمى المهني بالعربية', name: 'hero_title_ar', widget: 'string' }
@@ -44,3 +45,50 @@ collections:
           - { label: 'وصف الجائزة بالإنجليزية', name: 'award_en', widget: 'text' }
           - { label: 'البريد الإلكتروني', name: 'email', widget: 'string' }
           - { label: 'رقم التواصل', name: 'phone', widget: 'string' }
+
+          - label: 'الدورات التدريبية التي التحقت بها'
+            name: 'courses_attended'
+            widget: 'list'
+            required: false
+            fields:
+              - { label: 'اسم الدورة بالعربية', name: 'name_ar', widget: 'string' }
+              - { label: 'اسم الدورة بالإنجليزية', name: 'name_en', widget: 'string', required: false }
+              - { label: 'الجهة المقدمة بالعربية', name: 'provider_ar', widget: 'string', required: false }
+              - { label: 'الدور بالعربية', name: 'role_ar', widget: 'string', required: false }
+              - { label: 'عدد الساعات بالعربية', name: 'hours_ar', widget: 'string', required: false }
+              - { label: 'التاريخ', name: 'date', widget: 'string', required: false }
+              - { label: 'الشهادة أو المرفق', name: 'attachment', widget: 'file', required: false }
+          - label: 'البرامج والدورات وورش العمل التي قدمتها أو نفذتها'
+            name: 'programs_delivered'
+            widget: 'list'
+            required: false
+            fields:
+              - { label: 'اسم البرنامج بالعربية', name: 'name_ar', widget: 'string' }
+              - { label: 'اسم البرنامج بالإنجليزية', name: 'name_en', widget: 'string', required: false }
+              - { label: 'الدور بالعربية', name: 'role_ar', widget: 'string', required: false }
+              - { label: 'الفئة المستفيدة', name: 'provider_ar', widget: 'string', required: false }
+              - { label: 'عدد الساعات بالعربية', name: 'hours_ar', widget: 'string', required: false }
+              - { label: 'التاريخ', name: 'date', widget: 'string', required: false }
+              - { label: 'صورة أو مرفق', name: 'attachment', widget: 'file', required: false }
+          - label: 'الأنظمة والمنصات التعليمية'
+            name: 'platforms'
+            widget: 'list'
+            required: false
+            fields:
+              - { label: 'اسم المنصة بالعربية', name: 'name_ar', widget: 'string' }
+              - { label: 'اسم المنصة بالإنجليزية', name: 'name_en', widget: 'string', required: false }
+              - { label: 'التصنيف بالعربية', name: 'category_ar', widget: 'string', required: false }
+              - { label: 'التصنيف بالإنجليزية', name: 'category_en', widget: 'string', required: false }
+              - { label: 'تفاصيل الخبرة بالعربية', name: 'description_ar', widget: 'text', required: false }
+              - { label: 'تفاصيل الخبرة بالإنجليزية', name: 'description_en', widget: 'text', required: false }
+              - { label: 'شعار المنصة', name: 'logo', widget: 'image', required: false }
+          - label: 'المشاركات والفعاليات المدرسية'
+            name: 'school_gallery'
+            widget: 'list'
+            required: false
+            fields:
+              - { label: 'اسم الفعالية بالعربية', name: 'title_ar', widget: 'string' }
+              - { label: 'اسم الفعالية بالإنجليزية', name: 'title_en', widget: 'string', required: false }
+              - { label: 'تاريخ الفعالية', name: 'date', widget: 'string', required: false }
+              - { label: 'الوصف بالعربية', name: 'description_ar', widget: 'text', required: false }
+              - { label: 'صورة الفعالية', name: 'image', widget: 'image' }
