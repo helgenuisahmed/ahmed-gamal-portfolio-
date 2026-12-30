@@ -31,3 +31,8 @@
 .course-table tr:last-child td{border-bottom:0}
 .course-table tbody tr:hover{background:#fbfaf7}
 @media(max-width:680px){.course-tools{align-items:stretch}.date-filter{justify-content:space-between}.date-filter select{flex:1}.course-table th,.course-table td{padding:11px 12px}}
+
+/* Let the course table use the full content width instead of one grid column */
+.course-cards.table-mode{display:block;width:100%;}
+.course-cards.table-mode .course-table-wrap{display:block;width:100%;max-width:100%;}
+.course-cards.table-mode .course-table{width:100%;}
