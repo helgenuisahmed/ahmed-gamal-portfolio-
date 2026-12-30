@@ -15,3 +15,19 @@
 .topbar nav a.active{color:#a98545;font-weight:700}.topbar nav a.active:after{width:100%}.inner-page main{min-height:65vh}.inner-page main>.section:first-child{padding-top:72px}@media(max-width:680px){.topbar nav a.active{background:#f3eee3;border-radius:8px;padding:9px 12px}}
 
 .topbar nav{gap:12px}.topbar nav a{font-size:12px;white-space:nowrap}
+
+/* Course list view controls and responsive table */
+.course-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:22px 0}
+.view-switch{display:flex;gap:8px;flex-wrap:wrap}
+.view-btn{border:1px solid #d9d4c9;background:#fff;color:#34495a;border-radius:8px;padding:9px 15px;font:600 13px inherit;cursor:pointer}
+.view-btn.active{background:#142c42;color:#fff;border-color:#142c42}
+.date-filter{display:flex;align-items:center;gap:10px;color:#596875;font-size:13px}
+.date-filter select{border:1px solid #d9d4c9;border-radius:8px;background:#fff;color:#24394b;padding:9px 30px 9px 12px;font:inherit;min-width:130px}
+.course-table-wrap{width:100%;overflow-x:auto;border:1px solid #e8e3d9;border-radius:12px;background:#fff}
+.course-table{width:100%;border-collapse:collapse;min-width:650px;text-align:start}
+.course-table th,.course-table td{padding:15px 17px;border-bottom:1px solid #eee9e0;text-align:start;vertical-align:middle}
+.course-table th{background:#f5f2eb;color:#31485b;font-size:13px;font-weight:700}
+.course-table td{font-size:14px;color:#4f5e69}
+.course-table tr:last-child td{border-bottom:0}
+.course-table tbody tr:hover{background:#fbfaf7}
+@media(max-width:680px){.course-tools{align-items:stretch}.date-filter{justify-content:space-between}.date-filter select{flex:1}.course-table th,.course-table td{padding:11px 12px}}
