@@ -77,7 +77,9 @@ menu.addEventListener("click",()=>nav.classList.toggle("open"));
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 loadManagedContent();
 
-let activeCourseTab="attended";\nlet courseView="grid";\nlet courseYearFilter="all";
+let activeCourseTab="attended";
+let courseView="grid";
+let courseYearFilter="all";
 function makeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
 function openModal(title,body,image){const root=document.getElementById("modalContent");root.replaceChildren();root.append(makeEl("h3","modal-title",title),makeEl("p","modal-description",body||""));if(image){const img=makeEl("img","modal-image");img.src=image;img.alt=title;root.append(img);}const m=document.getElementById("detailModal");m.classList.add("open");m.setAttribute("aria-hidden","false");}
 function closeModal(){const m=document.getElementById("detailModal");m.classList.remove("open");m.setAttribute("aria-hidden","true");}
