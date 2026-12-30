@@ -36,3 +36,10 @@
 .course-cards.table-mode{display:block;width:100%;}
 .course-cards.table-mode .course-table-wrap{display:block;width:100%;max-width:100%;}
 .course-cards.table-mode .course-table{width:100%;}
+
+/* Full-width table views for initiatives and school gallery */
+#initiativeCards.table-mode,#galleryCards.table-mode{display:block;width:100%}
+#initiativeCards.table-mode .course-table-wrap,#galleryCards.table-mode .course-table-wrap{width:100%;max-width:100%;display:block}
+#initiativeCards.table-mode .course-table,#galleryCards.table-mode .course-table{width:100%;min-width:760px}
+.gallery-thumb{width:88px;height:64px;object-fit:cover;border-radius:7px;display:block}
+.item-date{font-size:12px!important;color:#a17d40!important;margin-top:12px!important}
