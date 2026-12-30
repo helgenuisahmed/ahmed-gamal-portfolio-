@@ -41,6 +41,7 @@ collections:
               - { label: 'الوصف بالإنجليزية', name: 'description_en', widget: 'text' }
               - { label: 'التصنيف بالعربية', name: 'tag_ar', widget: 'string' }
               - { label: 'التصنيف بالإنجليزية', name: 'tag_en', widget: 'string' }
+              - { label: 'تاريخ المبادرة', name: 'date', widget: 'string', required: false }
           - { label: 'وصف الجائزة بالعربية', name: 'award_ar', widget: 'text' }
           - { label: 'وصف الجائزة بالإنجليزية', name: 'award_en', widget: 'text' }
           - { label: 'البريد الإلكتروني', name: 'email', widget: 'string' }
