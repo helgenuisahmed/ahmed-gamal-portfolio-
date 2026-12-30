@@ -91,6 +91,7 @@ function renderCourses(data){
   const root=document.getElementById("courseCards");
   if(!root)return;
   root.replaceChildren();
+  root.classList.toggle("table-mode",courseView==="table");
   const items=activeCourseTab==="attended"?(data.courses_attended||[]):(data.programs_delivered||[]);
   const yearSelect=document.getElementById("courseYearFilter");
   const years=[...new Set(items.map(item=>courseDateYear(item.date)).filter(Boolean))].sort((x,y)=>y.localeCompare(x));
