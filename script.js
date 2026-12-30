@@ -77,13 +77,63 @@ menu.addEventListener("click",()=>nav.classList.toggle("open"));
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 loadManagedContent();
 
-let activeCourseTab="attended";
+let activeCourseTab="attended";\nlet courseView="grid";\nlet courseYearFilter="all";
 function makeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
 function openModal(title,body,image){const root=document.getElementById("modalContent");root.replaceChildren();root.append(makeEl("h3","modal-title",title),makeEl("p","modal-description",body||""));if(image){const img=makeEl("img","modal-image");img.src=image;img.alt=title;root.append(img);}const m=document.getElementById("detailModal");m.classList.add("open");m.setAttribute("aria-hidden","false");}
 function closeModal(){const m=document.getElementById("detailModal");m.classList.remove("open");m.setAttribute("aria-hidden","true");}
-function renderCourses(data){const root=document.getElementById("courseCards");if(!root)return;root.replaceChildren();const items=activeCourseTab==="attended"?(data.courses_attended||[]):(data.programs_delivered||[]);if(!items.length){root.append(makeEl("p","empty-note",language==="ar"?"سيتم عرض التفاصيل هنا عند إضافتها من لوحة التحكم.":"Details will appear here once added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","initiative-card");card.append(makeEl("h3","",language==="ar"?item.name_ar:item.name_en),makeEl("p","",language==="ar"?item.role_ar||item.provider_ar||"":item.role_en||item.provider_en||""),makeEl("p","",language==="ar"?item.hours_ar||"":item.hours_en||""),makeEl("p","",item.date||""));if(item.attachment){const a=makeEl("a","attachment-link",language==="ar"?"عرض الشهادة أو المرفق":"View certificate or attachment");a.href=assetUrl(item.attachment);a.target="_blank";a.rel="noopener";card.append(a);}root.append(card);});}
+function courseDateYear(value){
+  const match=String(value||"").match(/(?:19|20)\\d{2}/);
+  return match?match[0]:"";
+}
+function renderCourses(data){
+  const root=document.getElementById("courseCards");if(!root)return;
+  root.replaceChildren();
+  const items=activeCourseTab==="attended"?(data.courses_attended||[]):(data.programs_delivered||[]);
+  const yearSelect=document.getElementById("courseYearFilter");
+  const years=[...new Set(items.map(item=>courseDateYear(item.date)).filter(Boolean))].sort((a,b)=>b.localeCompare(a));
+  if(yearSelect){
+    const selected=courseYearFilter;
+    yearSelect.replaceChildren();
+    const all=makeEl("option","",language==="ar"?"كل السنوات":"All years");all.value="all";yearSelect.append(all);
+    years.forEach(year=>{const option=makeEl("option","",year);option.value=year;yearSelect.append(option);});
+    yearSelect.value=years.includes(selected)?selected:"all";
+    courseYearFilter=yearSelect.value;
+  }
+  const filtered=courseYearFilter==="all"?items:items.filter(item=>courseDateYear(item.date)===courseYearFilter);
+  const empty=language==="ar"?"لا توجد عناصر تطابق التصفية المحددة.":"No items match the selected filter.";
+  if(!filtered.length){root.append(makeEl("p","empty-note",items.length?empty:(language==="ar"?"سيتم عرض التفاصيل هنا عند إضافتها من لوحة التحكم.":"Details will appear here once added through the dashboard."));return;}
+  if(courseView==="table"){
+    const wrap=makeEl("div","course-table-wrap");
+    const table=makeEl("table","course-table");
+    const thead=document.createElement("thead"),headRow=document.createElement("tr");
+    const headers=language==="ar"?["اسم الدورة / البرنامج","الدور أو الجهة","عدد الساعات","التاريخ","المرفق"]:["Course / program","Role or provider","Hours","Date","Attachment"];
+    headers.forEach(label=>headRow.append(makeEl("th","",label)));
+    thead.append(headRow);table.append(thead);
+    const tbody=document.createElement("tbody");
+    filtered.forEach(item=>{
+      const tr=document.createElement("tr");
+      const name=language==="ar"?item.name_ar:item.name_en||item.name_ar;
+      const role=language==="ar"?(item.role_ar||item.provider_ar||""):(item.role_en||item.provider_en||item.role_ar||item.provider_ar||"");
+      const hours=language==="ar"?(item.hours_ar||""):(item.hours_en||item.hours_ar||"");
+      [name,role,hours,item.date||""].forEach(value=>tr.append(makeEl("td","",value)));
+      const td=document.createElement("td");
+      if(item.attachment){const a=makeEl("a","attachment-link",language==="ar"?"عرض المرفق":"View");a.href=assetUrl(item.attachment);a.target="_blank";a.rel="noopener";td.append(a);}else td.textContent="—";
+      tr.append(td);tbody.append(tr);
+    });
+    table.append(tbody);wrap.append(table);root.append(wrap);
+  }else{
+    filtered.forEach(item=>{
+      const card=makeEl("article","initiative-card");
+      card.append(makeEl("h3","",language==="ar"?item.name_ar:item.name_en||item.name_ar),makeEl("p","",language==="ar"?item.role_ar||item.provider_ar||"":item.role_en||item.provider_en||item.role_ar||item.provider_ar||""),makeEl("p","",language==="ar"?item.hours_ar||"":item.hours_en||item.hours_ar||""),makeEl("p","",item.date||""));
+      if(item.attachment){const a=makeEl("a","attachment-link",language==="ar"?"عرض الشهادة أو المرفق":"View certificate or attachment");a.href=assetUrl(item.attachment);a.target="_blank";a.rel="noopener";card.append(a);}
+      root.append(card);
+    });
+  }
+}
 function renderPlatforms(items){const root=document.getElementById("platformCards");if(!root)return;root.replaceChildren();(items||[]).forEach(item=>{const card=makeEl("button","platform-card");card.type="button";if(item.logo){const img=makeEl("img","platform-logo");img.src=assetUrl(item.logo);img.alt=item.name_ar;card.append(img);}else card.append(makeEl("span","platform-initial",item.name_ar.slice(0,2)));card.append(makeEl("strong","",language==="ar"?item.name_ar:item.name_en),makeEl("small","",language==="ar"?item.category_ar:item.category_en));card.addEventListener("click",()=>openModal(language==="ar"?item.name_ar:item.name_en,language==="ar"?item.description_ar:item.description_en,assetUrl(item.logo)));root.append(card);});}
 function renderGallery(items){const root=document.getElementById("galleryCards");if(!root)return;root.replaceChildren();if(!items?.length){root.append(makeEl("p","empty-note",language==="ar"?"ستظهر صور المشاركات والفعاليات بعد إضافتها من لوحة التحكم.":"Activity photos will appear here after being added through the dashboard."));return;}items.forEach(item=>{const card=makeEl("article","gallery-card");const img=makeEl("img","gallery-image");img.src=assetUrl(item.image);img.alt=item.title_ar;card.append(img,makeEl("h3","",language==="ar"?item.title_ar:item.title_en),makeEl("p","",item.date||""),makeEl("p","",language==="ar"?item.description_ar:item.description_en));root.append(card);});}
-document.querySelectorAll("[data-course-tab]").forEach(btn=>btn.addEventListener("click",()=>{activeCourseTab=btn.dataset.courseTab;document.querySelectorAll("[data-course-tab]").forEach(b=>b.classList.toggle("active",b===btn));if(window.siteContent)renderCourses(window.siteContent);}));
+document.querySelectorAll("[data-course-tab]").forEach(btn=>btn.addEventListener("click",()=>{activeCourseTab=btn.dataset.courseTab;courseYearFilter="all";document.querySelectorAll("[data-course-tab]").forEach(b=>b.classList.toggle("active",b===btn));if(window.siteContent)renderCourses(window.siteContent);}));
+document.querySelectorAll("[data-course-view]").forEach(btn=>btn.addEventListener("click",()=>{courseView=btn.dataset.courseView;document.querySelectorAll("[data-course-view]").forEach(b=>b.classList.toggle("active",b===btn));if(window.siteContent)renderCourses(window.siteContent);}));
+document.getElementById("courseYearFilter")?.addEventListener("change",event=>{courseYearFilter=event.target.value;if(window.siteContent)renderCourses(window.siteContent);});
 document.querySelectorAll("[data-close-modal]").forEach(el=>el.addEventListener("click",closeModal));
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();});
