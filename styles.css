@@ -19,7 +19,7 @@
 /* Course list view controls and responsive table */
 .course-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:22px 0}
 .view-switch{display:flex;gap:8px;flex-wrap:wrap}
-.view-btn{border:1px solid #d9d4c9;background:#fff;color:#34495a;border-radius:8px;padding:9px 15px;font:600 13px inherit;cursor:pointer}
+.view-btn{border:1px solid #d9d4c9;background:#fff;color:#34495a;border-radius:8px;padding:9px 15px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer}
 .view-btn.active{background:#142c42;color:#fff;border-color:#142c42}
 .date-filter{display:flex;align-items:center;gap:10px;color:#596875;font-size:13px}
 .date-filter select{border:1px solid #d9d4c9;border-radius:8px;background:#fff;color:#24394b;padding:9px 30px 9px 12px;font:inherit;min-width:130px}
