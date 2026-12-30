@@ -21,7 +21,7 @@ function setLanguage(lang){
   });
   toggle.textContent=lang==="ar"?"English":"العربية";
   document.title=lang==="ar"?"أحمد جمال حسن | قائد تربوي وإداري":"Ahmed Gamal Hassan | Educational & School Leader";
-  if(window.siteContent){renderCourses(window.siteContent);renderPlatforms(window.siteContent.platforms);renderGallery(window.siteContent.school_gallery);}
+  if(window.siteContent){renderInitiatives(window.siteContent.initiatives||[]);renderCourses(window.siteContent);renderPlatforms(window.siteContent.platforms);renderGallery(window.siteContent.school_gallery);}
 }
 
 function setBilingual(el, ar, en){
