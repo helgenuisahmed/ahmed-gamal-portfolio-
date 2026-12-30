@@ -82,7 +82,7 @@ function makeEl(tag,cls,text){const e=document.createElement(tag);if(cls)e.class
 function openModal(title,body,image){const root=document.getElementById("modalContent");root.replaceChildren();root.append(makeEl("h3","modal-title",title),makeEl("p","modal-description",body||""));if(image){const img=makeEl("img","modal-image");img.src=image;img.alt=title;root.append(img);}const m=document.getElementById("detailModal");m.classList.add("open");m.setAttribute("aria-hidden","false");}
 function closeModal(){const m=document.getElementById("detailModal");m.classList.remove("open");m.setAttribute("aria-hidden","true");}
 function courseDateYear(value){
-  const match=String(value||"").match(/(?:19|20)\\d{2}/);
+  const match=String(value||"").match(/(?:19|20)\d{2}/);
   return match?match[0]:"";
 }
 function renderCourses(data){
