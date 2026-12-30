@@ -72,38 +72,38 @@
     {
       "name_ar": "ViewClass",
       "name_en": "ViewClass",
-      "category_ar": "منصة إدارة التعلم والمتابعة",
+      "category_ar": "منصة إدارة التعلم الإلكتروني والمتابعة",
       "category_en": "Learning management and follow-up",
-      "description_ar": "توظيف المنصة في التخطيط والمتابعة وإدارة الجداول والواجبات والتقويم وتوثيق الأداء المدرسي.",
+      "description_ar": "مدير النظام",
       "description_en": "Using the platform for planning, follow-up, timetables, assignments, assessment, and school performance documentation.",
-      "logo": ""
+      "logo": "/assets/uploads/viewclass_big.png"
     },
     {
       "name_ar": "نظام نور",
       "name_en": "Noor System",
       "category_ar": "نظام الإدارة التعليمية",
       "category_en": "Education management system",
-      "description_ar": "استخدام خدمات النظام في أعمال شؤون الطلاب والعمليات المدرسية.",
-      "description_en": "Using the system services for student affairs and school operations.",
-      "logo": ""
+      "description_ar": "معلم - وكيل - جميع صلاحيات مدير المدرسة\n\nمنصة نور هي نظام متكامل يربط جميع المؤسسات التعليمية التابعة لوزارة التعليم من خلال قاعدة بيانات شاملة، يتم من خلالها متابعة بيانات الطلاب في مراحل التعليم العام، مع التركيز على الجوانب الأساسية مثل الاختبارات، الحضور والغياب، وغيرها من العمليات التي تؤثر على المسار التعليمي للطالب.",
+      "description_en": "Teacher – Vice Principal – Full School Principal Administrative Permissions\n\nThe Noor Platform is an integrated educational information system that connects all educational institutions affiliated with the Saudi Ministry of Education through a comprehensive, centralized database. It enables the efficient management and monitoring of student records throughout all stages of general education, with a focus on essential educational processes, including examinations, attendance, absenteeism, and other key aspects that influence students' academic progress.",
+      "logo": "/assets/uploads/logo_new.png"
     },
     {
       "name_ar": "منصة مدرستي",
       "name_en": "Madrasati",
       "category_ar": "منصة التعليم الإلكتروني",
       "category_en": "E-learning platform",
-      "description_ar": "توظيف أدوات المنصة لدعم التعليم والتواصل والمهام التعليمية.",
-      "description_en": "Using platform tools to support learning, communication, and educational tasks.",
-      "logo": ""
+      "description_ar": "تضم منصة مدرستي العديد من الأدوات التعليمية الإلكترونية التي تدعم عمليات التعليم والتعلم، وتسهم في تحقيق الأهداف التعليمية للمناهج والمقررات، كما تدعم تحقيق المهارات والقيم والمعارف للطلاب والطالبات لتتلاءم مع المتطلبات الرقمية للحاضر والمستقبل.",
+      "description_en": "The Madrasati Platform offers a wide range of digital educational tools that support teaching and learning processes and contribute to achieving the educational objectives of curricula and courses. It also promotes the development of students' skills, values, and knowledge, ensuring they are well-equipped to meet the digital demands of the present and future.",
+      "logo": "/assets/uploads/logo-2-638593241344546491.png"
     },
     {
       "name_ar": "منصة مدارس",
-      "name_en": "Madaris Platform",
+      "name_en": "Madaris ",
       "category_ar": "نظام إدارة المدارس",
       "category_en": "School management system",
-      "description_ar": "التعامل مع خدمات المنصة وإجراءات التسجيل والعقود والعمليات المدرسية.",
-      "description_en": "Working with platform services, registration, contracts, and school processes.",
-      "logo": ""
+      "description_ar": "منصة رقمية متكاملة تربط أولياء الأمور بالمدارس الأهلية في بيئة موحدة، بما يسهم في تسهيل إجراءات التسجيل والسداد، وتعزيز التواصل، وتيسير الوصول إلى خدمات الدعم والمساندة.\nالمهام والمسؤوليات\n- الإشراف الإداري على عمليات المنصة ومتابعة سير العمل داخل المدارس.\n- إدارة القسائم التعليمية المسائية والإشراف على إجراءاتها.\n- إدارة القسائم التعليمية المخصصة للطلاب ذوي الإعاقة ومتابعة متطلباتها.\n- تنظيم وتوزيع الأدوار والصلاحيات والمسؤوليات بين الكوادر المعنية.\n- متابعة تنفيذ الإجراءات الإدارية وضمان الالتزام بالأنظمة والتعليمات المعتمدة.",
+      "description_en": "An integrated digital platform that connects parents with private schools through a unified environment, streamlining student enrollment and payment procedures, enhancing communication, and providing convenient access to support services.\nRoles & Responsibilities\n- Oversee the platform's administrative operations and monitor workflow across the school.\n- Manage evening educational vouchers and supervise their related procedures.\n- Administer educational vouchers designated for students with disabilities and ensure all relevant requirements are met.\n- Organize and allocate roles, permissions, and responsibilities among relevant personnel.\n- Monitor the implementation of administrative procedures and ensure compliance with approved regulations and guidelines.",
+      "logo": "/assets/uploads/صورة2.png"
     },
     {
       "name_ar": "Microsoft Teams",
