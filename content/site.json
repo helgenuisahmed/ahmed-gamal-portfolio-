@@ -112,6 +112,15 @@
       "date": "06/04/2021",
       "hours_ar": "4",
       "attachment": "/assets/uploads/007-مدرستي-تبرمج.pdf"
+    },
+    {
+      "name_ar": "مايكروسوفت تيمز",
+      "name_en": "Microsoft Teams",
+      "role_ar": "مدرب",
+      "provider_ar": "معلمين",
+      "hours_ar": "4",
+      "attachment": "/assets/uploads/006-microsoft-teams.pdf",
+      "date": "23/11/2020"
     }
   ],
   "platforms": [
