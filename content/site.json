@@ -85,6 +85,15 @@
       "hours_ar": "8",
       "date": "27/10/2018",
       "attachment": "/assets/uploads/003-التعلم-التعاوني.pdf"
+    },
+    {
+      "name_ar": "خرائط المفاهيم",
+      "name_en": "خرائط المفاهيم",
+      "role_ar": "مدرب",
+      "provider_ar": "معلمين",
+      "hours_ar": "8",
+      "date": "14/05/2019",
+      "attachment": "/assets/uploads/004-خرائط-المفاهيم.pdf"
     }
   ],
   "platforms": [
