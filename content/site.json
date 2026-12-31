@@ -103,6 +103,15 @@
       "hours_ar": "8",
       "date": "21/11/2020",
       "attachment": "/assets/uploads/005-الصف-المقلوب.pdf"
+    },
+    {
+      "name_ar": "مدرستي تبرمج",
+      "name_en": "مدرستي تبرمج",
+      "role_ar": "مدرب",
+      "provider_ar": "معلمين",
+      "date": "06/04/2021",
+      "hours_ar": "4",
+      "attachment": "/assets/uploads/007-مدرستي-تبرمج.pdf"
     }
   ],
   "platforms": [
