@@ -65,7 +65,26 @@
       "provider_ar": "معلمين",
       "hours_ar": "8",
       "date": "17/02/2018",
-      "attachment": "/assets/uploads/001-إدارة-البيئة-التعليمية.pdf"
+      "attachment": "/assets/uploads/001-إدارة-البيئة-التعليمية.pdf",
+      "role_ar": "مدرب"
+    },
+    {
+      "name_ar": "التعلم النشط",
+      "name_en": "التعلم النشط",
+      "role_ar": "مدرب",
+      "provider_ar": "معلمين",
+      "hours_ar": "8",
+      "date": "12/03/2018",
+      "attachment": "/assets/uploads/002-التعلم-النشط.pdf"
+    },
+    {
+      "name_ar": "التعلم التعاوني",
+      "name_en": "التعلم التعاوني",
+      "role_ar": "مدرب",
+      "provider_ar": "معلمين",
+      "hours_ar": "8",
+      "date": "27/10/2018",
+      "attachment": "/assets/uploads/003-التعلم-التعاوني.pdf"
     }
   ],
   "platforms": [
